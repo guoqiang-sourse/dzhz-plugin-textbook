@@ -2,15 +2,15 @@
   "manifestVersion": 1,
   "id": "top.dzhz.plugin.textbook",
   "name": "教材助手",
-  "summary": "从岱宗教材阅读器记录页笔记，并按次授权小岱读取当前页",
-  "version": "0.1.0",
-  "versionCode": 1,
+  "summary": "触控笔批注、教材页笔记和平板分屏问小岱",
+  "version": "0.2.0",
+  "versionCode": 2,
   "minAppVersionCode": 105,
   "author": {
     "name": "guoqiang-sourse",
     "url": "https://github.com/guoqiang-sourse"
   },
-  "projectUrl": "",
+  "projectUrl": "https://github.com/guoqiang-sourse/dzhz-plugin-textbook",
   "type": "dex",
   "apiVersion": 2,
   "dex": {
@@ -40,6 +40,11 @@
           }
         }
       }
-    ]
+    ],
+    "readerAssistant": {
+      "actionLabel": "问小岱",
+      "presentation": "sidebar_on_wide",
+      "prompt": "请讲解教材的{page}。先概括本页，再解释难懂的概念；有图表时请说明读法。看不清的内容请指出。"
+    }
   }
 }
