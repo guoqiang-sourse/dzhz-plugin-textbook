@@ -3,9 +3,9 @@
   "id": "top.dzhz.plugin.textbook",
   "name": "教材助手",
   "summary": "触控笔批注、教材页笔记和平板分屏问小岱",
-  "version": "0.2.0",
-  "versionCode": 2,
-  "minAppVersionCode": 105,
+  "version": "0.3.0",
+  "versionCode": 3,
+  "minAppVersionCode": 106,
   "author": {
     "name": "guoqiang-sourse",
     "url": "https://github.com/guoqiang-sourse"
@@ -45,6 +45,52 @@
       "actionLabel": "问小岱",
       "presentation": "sidebar_on_wide",
       "prompt": "请讲解教材的{page}。先概括本页，再解释难懂的概念；有图表时请说明读法。看不清的内容请指出。"
+    },
+    "readerAnnotations": {
+      "ink": [
+        {
+          "label": "深蓝",
+          "rgb": "#1943B5"
+        },
+        {
+          "label": "黑色",
+          "rgb": "#17212F"
+        },
+        {
+          "label": "朱红",
+          "rgb": "#C22C34"
+        },
+        {
+          "label": "绿色",
+          "rgb": "#18734C"
+        },
+        {
+          "label": "紫色",
+          "rgb": "#7546AD"
+        }
+      ],
+      "highlighter": [
+        {
+          "label": "黄色",
+          "rgb": "#FFC107"
+        },
+        {
+          "label": "绿色",
+          "rgb": "#76D46E"
+        },
+        {
+          "label": "粉色",
+          "rgb": "#FA7AB3"
+        },
+        {
+          "label": "蓝色",
+          "rgb": "#61C6FF"
+        },
+        {
+          "label": "橙色",
+          "rgb": "#FF9A49"
+        }
+      ]
     }
   }
 }
