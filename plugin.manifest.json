@@ -3,9 +3,9 @@
   "id": "top.dzhz.plugin.textbook",
   "name": "教材助手",
   "summary": "触控笔批注、教材页笔记和平板分屏问小岱",
-  "version": "0.3.0",
-  "versionCode": 3,
-  "minAppVersionCode": 106,
+  "version": "0.3.1",
+  "versionCode": 4,
+  "minAppVersionCode": 107,
   "author": {
     "name": "guoqiang-sourse",
     "url": "https://github.com/guoqiang-sourse"
@@ -67,6 +67,34 @@
         {
           "label": "紫色",
           "rgb": "#7546AD"
+        },
+        {
+          "label": "棕色",
+          "rgb": "#80492A"
+        },
+        {
+          "label": "橙色",
+          "rgb": "#C85A11"
+        },
+        {
+          "label": "青色",
+          "rgb": "#007D88"
+        },
+        {
+          "label": "玫红",
+          "rgb": "#B32767"
+        },
+        {
+          "label": "靛蓝",
+          "rgb": "#373D9E"
+        },
+        {
+          "label": "灰色",
+          "rgb": "#586477"
+        },
+        {
+          "label": "白色",
+          "rgb": "#FFFFFF"
         }
       ],
       "highlighter": [
@@ -89,8 +117,46 @@
         {
           "label": "橙色",
           "rgb": "#FF9A49"
+        },
+        {
+          "label": "浅紫",
+          "rgb": "#BE9BFF"
+        },
+        {
+          "label": "薄荷",
+          "rgb": "#53DFC4"
+        },
+        {
+          "label": "柠檬黄",
+          "rgb": "#E1EC66"
+        },
+        {
+          "label": "珊瑚红",
+          "rgb": "#FF8C80"
+        },
+        {
+          "label": "浅蓝",
+          "rgb": "#80A9FF"
+        },
+        {
+          "label": "浅玫红",
+          "rgb": "#E9A3DE"
+        },
+        {
+          "label": "浅灰",
+          "rgb": "#ADB7C4"
         }
-      ]
+      ],
+      "inkWidths": {
+        "minPercent": 25,
+        "maxPercent": 300,
+        "defaultPercent": 70
+      },
+      "highlighterWidths": {
+        "minPercent": 30,
+        "maxPercent": 250,
+        "defaultPercent": 100
+      }
     }
   }
 }
